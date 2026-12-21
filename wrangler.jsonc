@@ -1,0 +1,9 @@
+// Cloudflare Workers config for the erp-bayern site (static assets only).
+// Lets both production deploys and pull-request preview builds find the site.
+{
+  "name": "erp-bayern",
+  "compatibility_date": "2025-01-01",
+  "assets": {
+    "directory": "./erp-bayern-redesign"
+  }
+}
